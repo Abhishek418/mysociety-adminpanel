@@ -1,0 +1,10 @@
+services:
+  - type: static
+    name: mysociety-adminpanel
+    env: static
+    buildCommand: npm install && npm run build
+    publishPath: dist
+    routes:
+      - source: /*
+        destination: /index.html
+        type: rewrite
