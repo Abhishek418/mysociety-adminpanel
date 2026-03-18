@@ -5,8 +5,8 @@ import { supabase } from '../lib/supabase';
 
 export default function LoginScreen() {
     const navigate = useNavigate();
-    const [username, setUsername] = useState('abhisheky418@gmail.com'); // Defaulting for ease of use
-    const [password, setPassword] = useState('admin123'); // Defaulting for ease of use
+    const [username, setUsername] = useState(''); // Defaulting for ease of use
+    const [password, setPassword] = useState(''); // Defaulting for ease of use
     const [loading, setLoading] = useState(false);
     const [error, setError] = useState('');
 
